@@ -49,4 +49,4 @@ This project was developed to practice and strengthen fundamental C++ programmin
 
 ---
 
-**Author:** [Your Name]
+**Author:** Aziza Ahmadova
