@@ -1,29 +1,52 @@
-Battleship – C++ Console Game
+# 🚢 Battleship – C++ Console Game
 
-A console-based implementation of the classic Battleship game, developed in C++.
+A console-based implementation of the classic **Battleship game**, developed using **C++**.
 
-The game allows players to compete against a computer opponent on a 10×10 grid. Ships are placed randomly or manually, and players take turns attacking each other's fleets until all ships of one side are destroyed.
+The game allows a player to compete against a computer opponent on a **10×10 grid**. Ships can be placed manually or randomly, and players take turns attacking each other's fleets until all ships belonging to one side are destroyed.
 
-Features:
+## ✨ Features
 
-Manual and random ship placement
+- **Manual and random ship placement** – Choose how to arrange your fleet.
+- **Computer-generated layouts** – The computer randomly places its ships.
+- **Computer opponent** – The computer attacks using randomized coordinates.
+- **Hit and miss detection** – Tracks successful and unsuccessful attacks.
+- **Ship destruction detection** – Identifies when an entire ship has been sunk.
+- **Remaining ships counter** – Displays how many enemy ships are still afloat.
+- **Input validation** – Prevents invalid coordinates and repeated attacks.
+- **Automatic buffer marking** – Marks surrounding cells after a ship is destroyed.
+- **Win/loss detection** – Determines the winner when one fleet is completely destroyed.
 
-Computer-generated ship layouts
+## 🛠️ Technologies Used
 
-Randomized computer attacks
+- **Language:** C++
+- **Libraries:** iostream, string, limits, cstdlib, ctime
+- **Environment:** Visual Studio Code
 
-Hit and miss detection
+## 🎮 Game Rules
 
-Ship destruction detection
+Each player has a fleet of 10 ships:
 
-Remaining ships counter
+| Ship Type | Quantity |
+|---|---:|
+| Four-deck | 1 |
+| Three-deck | 2 |
+| Two-deck | 3 |
+| One-deck | 4 |
 
-Input validation
+Ships cannot touch each other, including diagonally.
 
-Automatic marking of cells surrounding sunk ships
+## 🎯 Project Purpose
 
-Win/loss detection
+This project was developed to practice and strengthen fundamental C++ programming skills, including:
 
-Technologies: C++, Standard Library
+- Functions and modular programming
+- Two-dimensional arrays
+- Loops and conditional statements
+- Recursion
+- Random number generation
+- Input validation
+- Game logic and problem-solving
 
-Purpose: A personal programming project focused on practicing C++ fundamentals, functions, arrays, loops, conditional statements, recursion, and game logic.
+---
+
+**Author:** [Your Name]
